@@ -4,4 +4,5 @@
 * Timer2: Sample rate clock generation
 
 ## USB
+* Driver: https://www.obdev.at/products/vusb/index.html
 * [[USB protocol]]
